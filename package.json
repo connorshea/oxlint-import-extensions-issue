@@ -1,0 +1,24 @@
+{
+  "name": "oxlint-import-extensions-issue",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.2",
+  "devDependencies": {
+    "@types/react": "^19.2.10",
+    "eslint": "^9.39.2",
+    "eslint-import-resolver-typescript": "^4.4.4",
+    "eslint-plugin-import": "^2.32.0",
+    "oxlint": "^1.43.0"
+  },
+  "dependencies": {
+    "react": "^19.2.4",
+    "typescript": "^5.9.3"
+  }
+}
