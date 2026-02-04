@@ -1,0 +1,16 @@
+{
+  "plugins": ["import"],
+  "categories": {
+    "correctness": "off"
+  },
+  "rules": {
+    "import/extensions": [
+      "error",
+      {
+        "ts": "never",
+        "tsx": "never",
+        "json": "always"
+      }
+    ]
+  }
+}
